@@ -7,7 +7,7 @@
   "background": {
     "enabled": true,
     "type": "image",
-    "url": "./media/background-image-1796315025514.gif"
+    "url": "./media/background-image-1796351657170.jpeg"
   },
   "heroMedia": {
     "enabled": true,
@@ -24,10 +24,10 @@
   "innerSurface": {
     "style": "image",
     "color": "#000000",
-    "url": "./media/inner-surface-image-1795996714890.gif",
-    "image": "./media/inner-surface-image-1795996714890.gif",
-    "wallpaper": "./media/inner-surface-image-1795996714890.gif",
-    "backgroundImage": "./media/inner-surface-image-1795996714890.gif"
+    "url": "./media/inner-surface-image-1796351659030.gif",
+    "image": "./media/inner-surface-image-1796351659030.gif",
+    "wallpaper": "./media/inner-surface-image-1796351659030.gif",
+    "backgroundImage": "./media/inner-surface-image-1796351659030.gif"
   },
   "live": {
     "enabled": true,
@@ -53,11 +53,11 @@
     "presentation": {
       "style": "image",
       "color": "#050505",
-      "url": "./media/media-card-image-1796315265851.gif",
+      "url": "./media/media-card-image-1796351662781.jpeg",
       "animation": "none",
-      "image": "./media/media-card-image-1796315265851.gif",
-      "wallpaper": "./media/media-card-image-1796315265851.gif",
-      "backgroundImage": "./media/media-card-image-1796315265851.gif"
+      "image": "./media/media-card-image-1796351662781.jpeg",
+      "wallpaper": "./media/media-card-image-1796351662781.jpeg",
+      "backgroundImage": "./media/media-card-image-1796351662781.jpeg"
     },
     "externalMedia": [
       {
