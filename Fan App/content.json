@@ -45,9 +45,18 @@
     "enabled": true,
     "collections": [
       {
-        "id": "collection-1783820011390-b6c047e8c036d8",
-        "title": "Add Media",
-        "items": []
+        "id": "collection-1796477257659-399639dd1fa4f8",
+        "title": "Biography",
+        "items": [
+          {
+            "id": "item-1796477317503-b7f10e55fddfa8",
+            "title": "Bio",
+            "description": "",
+            "thumbnail": "./media/thumb-item-1796477317503-b7f10e55fddfa8-1796477370243.png",
+            "url": "./media/media-item-1796477317503-b7f10e55fddfa8-1796477367653.png",
+            "access": "public"
+          }
+        ]
       }
     ],
     "presentation": {
