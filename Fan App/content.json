@@ -90,6 +90,16 @@
         "thumbnail": "./media/thumb-external-1785076080297-6eb63a36855f5-1785076120325.png",
         "buttonText": "Open Media",
         "enabled": true
+      },
+      {
+        "id": "external-1796618577826-d8d88c743c6b5",
+        "provider": "custom",
+        "name": "Tetris",
+        "url": "",
+        "embed": "https://playbolt.app/play/tetris/",
+        "thumbnail": "./media/thumb-external-1796618577826-d8d88c743c6b5-1796618594442.jpeg",
+        "buttonText": "Play!",
+        "enabled": true
       }
     ]
   },
