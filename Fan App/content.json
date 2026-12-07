@@ -47,6 +47,10 @@
     {
       "label": "📸 Instagram",
       "url": "Https://www.instagram.com/djmofiya/embed/"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FDJMoFiya&tabs=timeline&width=340&height=520&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true"
     }
   ],
   "mediaGateway": {
