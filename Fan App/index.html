@@ -4197,6 +4197,81 @@ const url=safeURL(item.url);
 
 if(!url)return;
 
+// Recognize explicit social embed URLs; preserve ordinary links.
+let embedURL=null;
+try{
+const parsed=new URL(url);
+const host=parsed.hostname.toLowerCase();
+const path=parsed.pathname;
+if(parsed.protocol==="https:" && (
+((host==="www.facebook.com" || host==="facebook.com") && /^\/plugins\/(page|post|video)\.php$/.test(path)) ||
+((host==="www.instagram.com" || host==="instagram.com") && /^\/(?:p|reel|tv)\/[^/]+\/embed(?:\/captioned)?\/?$/.test(path)) ||
+((host==="www.tiktok.com" || host==="tiktok.com") && /^\/(?:embed\/v2|player\/v1)\/\d+\/?$/.test(path)) ||
+((host==="www.youtube.com" || host==="www.youtube-nocookie.com") && /^\/embed\/[^/]+\/?$/.test(path)) ||
+(host==="player.vimeo.com" && /^\/video\/\d+\/?$/.test(path))
+)){
+embedURL=parsed.href;
+}
+}catch(e){}
+
+if(embedURL){
+const card=document.createElement("div");
+card.className="row innerSurface";
+card.style.flexDirection="column";
+card.style.alignItems="stretch";
+
+const header=document.createElement("div");
+header.style.display="flex";
+header.style.alignItems="center";
+header.style.justifyContent="space-between";
+header.style.gap="14px";
+
+const left=document.createElement("div");
+left.className="left";
+const label=document.createElement("div");
+label.className="label";
+label.textContent=item.label||"Link";
+const hint=document.createElement("div");
+hint.className="hint";
+hint.textContent=new URL(embedURL).hostname.replace(/^www\./,"")+"/";
+left.appendChild(label);
+left.appendChild(hint);
+
+const button=document.createElement("button");
+button.type="button";
+button.className="pill";
+button.textContent="Open";
+button.setAttribute("aria-expanded","false");
+let iframe=null;
+button.onclick=()=>{
+if(iframe){
+iframe.remove();
+iframe=null;
+button.textContent="Open";
+button.setAttribute("aria-expanded","false");
+return;
+}
+iframe=document.createElement("iframe");
+iframe.title=item.label||"Embedded content";
+iframe.style.width="100%";
+iframe.style.height="520px";
+iframe.style.border="0";
+iframe.style.borderRadius="14px";
+iframe.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";
+iframe.allowFullscreen=true;
+iframe.referrerPolicy="strict-origin-when-cross-origin";
+iframe.src=embedURL;
+card.appendChild(iframe);
+button.textContent="Close";
+button.setAttribute("aria-expanded","true");
+};
+header.appendChild(left);
+header.appendChild(button);
+card.appendChild(header);
+container.appendChild(card);
+return;
+}
+
 const a=document.createElement("a");
 
 a.className="row innerSurface";
@@ -4427,3 +4502,6 @@ setInterval(tick,POLL_INTERVAL);
 
 </body>
 </html>
+
+
+
