@@ -148,6 +148,39 @@
       "url": "https://app.djalamo.com",
       "buttonText": "Go",
       "enabled": true
+    },
+    {
+      "id": "supporter-1796624374634-1d524f5fd396d8",
+      "type": "supporter",
+      "name": "Leona EMM App",
+      "tagline": "Make Up And Beauty",
+      "description": "",
+      "thumbnail": "./media/supporter-supporter-1796624374634-1d524f5fd396d8-1796624721731.png",
+      "url": "https://leona-emm.github.io/LeonaEmm_App/Fan%20App/",
+      "buttonText": "Go!",
+      "enabled": true
+    },
+    {
+      "id": "supporter-1796624513869-2d31eb1f1c7f9",
+      "type": "supporter",
+      "name": "Girl With A Grill App",
+      "tagline": "Resteraunt",
+      "description": "Food That Hit Different",
+      "thumbnail": "./media/supporter-supporter-1796624513869-2d31eb1f1c7f9-1796624726469.png",
+      "url": "https://girlwithagrill.github.io/Girl-With-A-Grill/Fan%20App/",
+      "buttonText": "GO!",
+      "enabled": true
+    },
+    {
+      "id": "supporter-1796624703270-80fb7f8c7c59f",
+      "type": "supporter",
+      "name": "Building Kings And Queens",
+      "tagline": "Non Profit",
+      "description": "Community Awareness",
+      "thumbnail": "./media/supporter-supporter-1796624703270-80fb7f8c7c59f-1796624730090.png",
+      "url": "https://buildingkingsqueens.github.io/Building_Kings_Queens-App/Fan%20App/index.html",
+      "buttonText": "GO!",
+      "enabled": true
     }
   ],
   "community": {
