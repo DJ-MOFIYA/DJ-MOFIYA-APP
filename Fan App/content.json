@@ -100,6 +100,16 @@
         "thumbnail": "./media/thumb-external-1796618577826-d8d88c743c6b5-1796618594442.jpeg",
         "buttonText": "Play!",
         "enabled": true
+      },
+      {
+        "id": "external-1796619590433-955fa9e3d9d99",
+        "provider": "custom",
+        "name": "2048",
+        "url": "",
+        "embed": "https://www.play2048lite.com/embed",
+        "thumbnail": "./media/thumb-external-1796619590433-955fa9e3d9d99-1796619596359.jpeg",
+        "buttonText": "Play!",
+        "enabled": true
       }
     ]
   },
