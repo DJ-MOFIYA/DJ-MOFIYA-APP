@@ -90,6 +90,26 @@
         "thumbnail": "./media/thumb-external-1785076080297-6eb63a36855f5-1785076120325.png",
         "buttonText": "Open Media",
         "enabled": true
+      },
+      {
+        "id": "external-1796626894698-c24fb3af768418",
+        "provider": "custom",
+        "name": "Tetris Game",
+        "url": "",
+        "embed": "https://playbolt.app/play/tetris/",
+        "thumbnail": "./media/thumb-external-1796626894698-c24fb3af768418-1796626975433.jpg",
+        "buttonText": "Play!",
+        "enabled": true
+      },
+      {
+        "id": "external-1796626967437-f89848b8c6e418",
+        "provider": "custom",
+        "name": "2048",
+        "url": "https://www.play2048lite.com/embed?utm_source=chatgpt.com",
+        "embed": "",
+        "thumbnail": "./media/thumb-external-1796626967437-f89848b8c6e418-1796626976653.jpeg",
+        "buttonText": "Play!",
+        "enabled": true
       }
     ]
   },
