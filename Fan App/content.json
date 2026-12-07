@@ -112,12 +112,12 @@
         "enabled": true
       },
       {
-        "id": "external-1796684473894-3cb27e1743fe5",
+        "id": "external-1796686213339-e67e7ff7b93e",
         "provider": "custom",
         "name": "Official Merchandise",
-        "url": "",
-        "embed": "https://djmofiya.printful.me/product/outside-duh-unisex-classic-tee",
-        "thumbnail": "./media/thumb-external-1796684473894-3cb27e1743fe5-1796684523869.png",
+        "url": "https://djmofiya.printful.me/product/outside-duh-unisex-classic-tee",
+        "embed": "",
+        "thumbnail": "./media/thumb-external-1796686213339-e67e7ff7b93e-1796686234550.png",
         "buttonText": "Go!",
         "enabled": true
       }
