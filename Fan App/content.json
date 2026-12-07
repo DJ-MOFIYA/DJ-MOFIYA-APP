@@ -102,12 +102,12 @@
         "enabled": true
       },
       {
-        "id": "external-1796626967437-f89848b8c6e418",
+        "id": "external-1796627263638-518c3dfa8dec3",
         "provider": "custom",
         "name": "2048",
-        "url": "https://www.play2048lite.com/embed?utm_source=chatgpt.com",
-        "embed": "",
-        "thumbnail": "./media/thumb-external-1796626967437-f89848b8c6e418-1796626976653.jpeg",
+        "url": "",
+        "embed": "https://www.play2048lite.com/embed",
+        "thumbnail": "./media/thumb-external-1796627263638-518c3dfa8dec3-1796627294455.jpeg",
         "buttonText": "Play!",
         "enabled": true
       }
