@@ -22,12 +22,9 @@
   },
   "pillColor": "#76bb40",
   "innerSurface": {
-    "style": "image",
-    "color": "#000000",
-    "url": "./media/inner-surface-image-1796389209111.gif",
-    "image": "./media/inner-surface-image-1796389209111.gif",
-    "wallpaper": "./media/inner-surface-image-1796389209111.gif",
-    "backgroundImage": "./media/inner-surface-image-1796389209111.gif"
+    "style": "default",
+    "color": "",
+    "url": ""
   },
   "live": {
     "enabled": true,
