@@ -30,7 +30,7 @@
     "backgroundImage": "./media/inner-surface-image-1796741380598.gif"
   },
   "live": {
-    "enabled": true,
+    "enabled": false,
     "status": "live",
     "watch_url": "https://tunein.com/embed/player/s209909/",
     "description": "Your now listening to Glockawear Radio live on DJ Mo Fiya App"
