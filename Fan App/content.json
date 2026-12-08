@@ -7,7 +7,7 @@
   "background": {
     "enabled": true,
     "type": "image",
-    "url": "./media/background-image-1796623194880.gif"
+    "url": "./media/background-image-1796741378676.jpeg"
   },
   "heroMedia": {
     "enabled": true,
@@ -24,13 +24,13 @@
   "innerSurface": {
     "style": "image",
     "color": "#050505",
-    "url": "./media/inner-surface-image-1796623216146.gif",
-    "image": "./media/inner-surface-image-1796623216146.gif",
-    "wallpaper": "./media/inner-surface-image-1796623216146.gif",
-    "backgroundImage": "./media/inner-surface-image-1796623216146.gif"
+    "url": "./media/inner-surface-image-1796741380598.gif",
+    "image": "./media/inner-surface-image-1796741380598.gif",
+    "wallpaper": "./media/inner-surface-image-1796741380598.gif",
+    "backgroundImage": "./media/inner-surface-image-1796741380598.gif"
   },
   "live": {
-    "enabled": false,
+    "enabled": true,
     "status": "live",
     "watch_url": "https://tunein.com/embed/player/s209909/",
     "description": "Your now listening to Glockawear Radio live on DJ Mo Fiya App"
@@ -74,11 +74,11 @@
     "presentation": {
       "style": "image",
       "color": "#050505",
-      "url": "./media/media-card-image-1796623221436.gif",
+      "url": "./media/media-card-image-1796741385281.gif",
       "animation": "none",
-      "image": "./media/media-card-image-1796623221436.gif",
-      "wallpaper": "./media/media-card-image-1796623221436.gif",
-      "backgroundImage": "./media/media-card-image-1796623221436.gif"
+      "image": "./media/media-card-image-1796741385281.gif",
+      "wallpaper": "./media/media-card-image-1796741385281.gif",
+      "backgroundImage": "./media/media-card-image-1796741385281.gif"
     },
     "externalMedia": [
       {
