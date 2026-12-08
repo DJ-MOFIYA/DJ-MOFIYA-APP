@@ -120,6 +120,16 @@
         "thumbnail": "./media/thumb-external-1796686213339-e67e7ff7b93e-1796686234550.png",
         "buttonText": "Go!",
         "enabled": true
+      },
+      {
+        "id": "external-1796712233999-402c8d4a10ed88",
+        "provider": "custom",
+        "name": "",
+        "url": "",
+        "embed": "<iframe src=\"https://artist-submission.pages.dev\" width=\"100%\" height=\"900\" style=\"border:0;\"></iframe>",
+        "thumbnail": "./media/thumb-external-1796712233999-402c8d4a10ed88-1796712240448.png",
+        "buttonText": "Go",
+        "enabled": true
       }
     ]
   },
