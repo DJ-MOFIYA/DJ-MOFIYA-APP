@@ -223,14 +223,14 @@
       "enabled": true
     },
     {
-      "id": "supporter-1796841700718-c102254795a5f",
+      "id": "supporter-1796842284431-3ec986467084f8",
       "type": "supporter",
-      "name": "Glocawear Radio App",
-      "tagline": "App Store",
-      "description": "Internet Radio",
-      "thumbnail": "./media/supporter-supporter-1796841700718-c102254795a5f-1796841728016.jpg",
-      "url": "https://apps.apple.com/us/app/glocawear-radio/id1435929978 Glocawear Radio",
-      "buttonText": "go!",
+      "name": "Glockawear Radio App",
+      "tagline": "Internet Radio",
+      "description": "",
+      "thumbnail": "./media/supporter-supporter-1796842284431-3ec986467084f8-1796842293097.jpeg",
+      "url": "https://apps.apple.com/us/app/glocawear-radio/id1435929978",
+      "buttonText": "Go!",
       "enabled": true
     }
   ],
