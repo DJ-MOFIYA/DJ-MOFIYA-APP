@@ -30,7 +30,7 @@
     "backgroundImage": "./media/inner-surface-image-1796741380598.gif"
   },
   "live": {
-    "enabled": false,
+    "enabled": true,
     "status": "live",
     "watch_url": "https://tunein.com/embed/player/s209909/",
     "description": "Your now listening to Glockawear Radio live on DJ Mo Fiya App"
@@ -220,6 +220,17 @@
       "thumbnail": "./media/supporter-supporter-1796624703270-80fb7f8c7c59f-1796624730090.png",
       "url": "https://buildingkingsqueens.github.io/Building_Kings_Queens-App/Fan%20App/index.html",
       "buttonText": "GO!",
+      "enabled": true
+    },
+    {
+      "id": "supporter-1796841700718-c102254795a5f",
+      "type": "supporter",
+      "name": "Glocawear Radio App",
+      "tagline": "App Store",
+      "description": "Internet Radio",
+      "thumbnail": "./media/supporter-supporter-1796841700718-c102254795a5f-1796841728016.jpg",
+      "url": "https://apps.apple.com/us/app/glocawear-radio/id1435929978 Glocawear Radio",
+      "buttonText": "go!",
       "enabled": true
     }
   ],
