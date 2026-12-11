@@ -120,6 +120,16 @@
         "thumbnail": "./media/thumb-external-1796960570742-6778fb5213cf9-1796961168325.jpeg",
         "buttonText": "Play",
         "enabled": true
+      },
+      {
+        "id": "external-1796965771820-6e47e5636f4438",
+        "provider": "custom",
+        "name": "Pac Man",
+        "url": "",
+        "embed": "https://dj-mofiya.github.io/pacman/debug.htm",
+        "thumbnail": "./media/thumb-external-1796965771820-6e47e5636f4438-1796965781926.png",
+        "buttonText": "Play",
+        "enabled": true
       }
     ]
   },
