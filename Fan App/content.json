@@ -120,36 +120,6 @@
         "thumbnail": "./media/thumb-external-1796960570742-6778fb5213cf9-1796961168325.jpeg",
         "buttonText": "Play",
         "enabled": true
-      },
-      {
-        "id": "external-1796961106910-5324c1cff8754",
-        "provider": "custom",
-        "name": "Pac-Man",
-        "url": "",
-        "embed": "https://masonicgit.github.io/pacman/",
-        "thumbnail": "./media/thumb-external-1796961106910-5324c1cff8754-1796961172325.png",
-        "buttonText": "Play",
-        "enabled": true
-      },
-      {
-        "id": "external-1796961776259-6b7601e9e6cc88",
-        "provider": "custom",
-        "name": "Solitaire",
-        "url": "",
-        "embed": "https://khiemngs.github.io/solitaire/",
-        "thumbnail": "./media/thumb-external-1796961776259-6b7601e9e6cc88-1796961784080.png",
-        "buttonText": "Play",
-        "enabled": true
-      },
-      {
-        "id": "external-1796962150734-d0aeadfac4a2e",
-        "provider": "custom",
-        "name": "Solitaire",
-        "url": "",
-        "embed": "https://solitaire-online.com/embed/klondike.html?draw=1&theme=green",
-        "thumbnail": "./media/thumb-external-1796962150734-d0aeadfac4a2e-1796962165737.png",
-        "buttonText": "Play",
-        "enabled": true
       }
     ]
   },
