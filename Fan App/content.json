@@ -92,23 +92,43 @@
         "enabled": true
       },
       {
-        "id": "external-1796627263638-518c3dfa8dec3",
+        "id": "external-1796960414261-bff095e97f28",
         "provider": "custom",
-        "name": "2048",
+        "name": "Street Motion, Vol. 1",
         "url": "",
-        "embed": "https://www.play2048lite.com/embed",
-        "thumbnail": "./media/thumb-external-1796627263638-518c3dfa8dec3-1796627294455.jpeg",
-        "buttonText": "Play!",
+        "embed": "https://livemixtapes.com/embed/60608?theme=dark\"></iframe>",
+        "thumbnail": "./media/thumb-external-1796960414261-bff095e97f28-1796961163603.jpg",
+        "buttonText": "Play",
         "enabled": true
       },
       {
-        "id": "external-1796686213339-e67e7ff7b93e",
+        "id": "external-1796960516454-1f3cc3cb68a408",
         "provider": "custom",
-        "name": "Official Merchandise",
-        "url": "https://djmofiya.printful.me/product/outside-duh-unisex-classic-tee",
-        "embed": "",
-        "thumbnail": "./media/thumb-external-1796686213339-e67e7ff7b93e-1796686234550.png",
+        "name": "Merch",
+        "url": "",
+        "embed": "https://djmofiya.printful.me/product/outside-duh-unisex-classic-tee",
+        "thumbnail": "./media/thumb-external-1796960516454-1f3cc3cb68a408-1796961165655.png",
         "buttonText": "Go!",
+        "enabled": true
+      },
+      {
+        "id": "external-1796960570742-6778fb5213cf9",
+        "provider": "custom",
+        "name": "2048 Game",
+        "url": "",
+        "embed": "https://www.play2048lite.com/embed",
+        "thumbnail": "./media/thumb-external-1796960570742-6778fb5213cf9-1796961168325.jpeg",
+        "buttonText": "Play",
+        "enabled": true
+      },
+      {
+        "id": "external-1796961106910-5324c1cff8754",
+        "provider": "custom",
+        "name": "Pac-Man",
+        "url": "",
+        "embed": "https://masonicgit.github.io/pacman/",
+        "thumbnail": "./media/thumb-external-1796961106910-5324c1cff8754-1796961172325.png",
+        "buttonText": "Play",
         "enabled": true
       }
     ]
