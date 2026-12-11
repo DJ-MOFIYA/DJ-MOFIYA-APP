@@ -130,6 +130,16 @@
         "thumbnail": "./media/thumb-external-1796961106910-5324c1cff8754-1796961172325.png",
         "buttonText": "Play",
         "enabled": true
+      },
+      {
+        "id": "external-1796961454190-a34d6dc952a28",
+        "provider": "custom",
+        "name": "Solitaire",
+        "url": "",
+        "embed": "https://khiemngs.github.io/soliaire/",
+        "thumbnail": "./media/thumb-external-1796961454190-a34d6dc952a28-1796961459729.png",
+        "buttonText": "Play",
+        "enabled": true
       }
     ]
   },
