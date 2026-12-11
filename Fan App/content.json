@@ -140,6 +140,16 @@
         "thumbnail": "./media/thumb-external-1796961776259-6b7601e9e6cc88-1796961784080.png",
         "buttonText": "Play",
         "enabled": true
+      },
+      {
+        "id": "external-1796962150734-d0aeadfac4a2e",
+        "provider": "custom",
+        "name": "Solitaire",
+        "url": "",
+        "embed": "https://solitaire-online.com/embed/klondike.html?draw=1&theme=green",
+        "thumbnail": "./media/thumb-external-1796962150734-d0aeadfac4a2e-1796962165737.png",
+        "buttonText": "Play",
+        "enabled": true
       }
     ]
   },
