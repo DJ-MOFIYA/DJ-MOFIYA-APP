@@ -130,6 +130,16 @@
         "thumbnail": "./media/thumb-external-1796965771820-6e47e5636f4438-1796965781926.png",
         "buttonText": "Play",
         "enabled": true
+      },
+      {
+        "id": "external-1796966589843-9dbb61c2d7e3a",
+        "provider": "custom",
+        "name": "Tetris",
+        "url": "",
+        "embed": "https://dj-mofiya.github.io/javascript-tetris/",
+        "thumbnail": "./media/thumb-external-1796966589843-9dbb61c2d7e3a-1796966613366.jpg",
+        "buttonText": "Play",
+        "enabled": true
       }
     ]
   },
