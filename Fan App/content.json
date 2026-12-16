@@ -17,8 +17,8 @@
   },
   "chime": {
     "enabled": true,
-    "url": "./media/chime-1797310756757.mp3",
-    "volume": 0.65
+    "url": "./media/chime-1797410976095.mp3",
+    "volume": 0.5
   },
   "pillColor": "#ce0001",
   "innerSurface": {
