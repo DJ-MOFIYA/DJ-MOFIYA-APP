@@ -72,13 +72,10 @@
       }
     ],
     "presentation": {
-      "style": "image",
+      "style": "default",
       "color": "#050505",
-      "url": "./media/media-card-image-1797835141872.gif",
-      "animation": "none",
-      "image": "./media/media-card-image-1797835141872.gif",
-      "wallpaper": "./media/media-card-image-1797835141872.gif",
-      "backgroundImage": "./media/media-card-image-1797835141872.gif"
+      "url": "",
+      "animation": "none"
     },
     "externalMedia": [
       {
