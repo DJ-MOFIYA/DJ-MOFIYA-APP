@@ -267,5 +267,12 @@
     "enabled": true,
     "provider": "goat counter",
     "snippet": "<script data-goatcounter=\"https://djmofiya.goatcounter.com/count\"\n        async src=\"//gc.zgo.at/count.js\"></script>"
+  },
+  "homeEmbed": {
+    "enabled": true,
+    "title": "Fiya House Sessions",
+    "buttonText": "Play",
+    "embed": "https://www.youtube.com/embed/-SEwp3fE3Jk",
+    "thumbnail": "./media/thumb-home-embed-1798003204777.png"
   }
 }
