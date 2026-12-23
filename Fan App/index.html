@@ -556,6 +556,12 @@ gap:12px;
 padding:6px 10px;
 }
 
+#homeEmbedThumb{
+width:32px;
+height:32px;
+border-radius:8px;
+}
+
 #homeEmbedTitle{
 flex:1;
 min-width:0;
@@ -1378,6 +1384,7 @@ i
 <section id="homeEmbedSection" class="hidden">
 <div class="card">
 <div class="innerSurface">
+<div id="homeEmbedThumb" class="externalMediaThumb">↗</div>
 <div id="homeEmbedTitle" class="externalMediaTitle"></div>
 <button id="homeEmbedExpandBtn" class="externalMediaExpandBtn" type="button" aria-controls="homeEmbedMount" aria-expanded="false">Expand</button>
 </div>
@@ -3357,6 +3364,7 @@ mount.appendChild(iframe);
 function renderHomeEmbed(d){
 
 const section=document.getElementById("homeEmbedSection");
+const thumb=document.getElementById("homeEmbedThumb");
 const title=document.getElementById("homeEmbedTitle");
 const button=document.getElementById("homeEmbedExpandBtn");
 const mount=document.getElementById("homeEmbedMount");
@@ -3382,6 +3390,22 @@ section.classList.toggle("hidden",homeEmbedHiddenByData || activeView!=="home");
 if(!enabled){
 button.onclick=null;
 return;
+}
+
+const thumbnail=String(item.thumbnail || item.thumb || item.image || "").trim();
+
+if(thumb.dataset.thumbnail!==thumbnail){
+thumb.dataset.thumbnail=thumbnail;
+thumb.innerHTML="";
+
+if(thumbnail){
+const img=document.createElement("img");
+img.src=normalizeURL(thumbnail);
+img.alt="";
+thumb.appendChild(img);
+}else{
+thumb.textContent="↗";
+}
 }
 
 title.textContent=item.title || item.name || item.label || "Featured";
