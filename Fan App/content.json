@@ -252,6 +252,39 @@
       "url": "https://apps.apple.com/us/app/glocawear-radio/id1435929978",
       "buttonText": "Go!",
       "enabled": true
+    },
+    {
+      "id": "supporter-1798014654711-84e1d24cfff29",
+      "type": "supporter",
+      "name": "Mr. Jersey",
+      "tagline": "Clothing Brand",
+      "description": "",
+      "thumbnail": "./media/supporter-supporter-1798014654711-84e1d24cfff29-1798014898104.png",
+      "url": "https://mrjersey.github.io/MrJersey-App/Fan%20App/",
+      "buttonText": "APP",
+      "enabled": true
+    },
+    {
+      "id": "supporter-1798014753405-b6915956f17b18",
+      "type": "supporter",
+      "name": "Dr. Artist",
+      "tagline": "Musician",
+      "description": "",
+      "thumbnail": "./media/supporter-supporter-1798014753405-b6915956f17b18-1798014901038.jpeg",
+      "url": "https://dreartist.github.io/Dre-Artist-/Fan%20App/",
+      "buttonText": "GO",
+      "enabled": true
+    },
+    {
+      "id": "supporter-1798014889981-f97df61cb720a",
+      "type": "supporter",
+      "name": "Skunk And Munk",
+      "tagline": "Animation",
+      "description": "Kids Music Cartoon",
+      "thumbnail": "./media/supporter-supporter-1798014889981-f97df61cb720a-1798014902648.jpeg",
+      "url": "https://skunkandmunk.github.io/SkunkAndMunk_APP/Fan%20App/",
+      "buttonText": "GO",
+      "enabled": true
     }
   ],
   "community": {
