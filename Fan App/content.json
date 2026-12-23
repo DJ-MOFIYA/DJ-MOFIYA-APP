@@ -140,6 +140,16 @@
         "thumbnail": "./media/thumb-external-1796966589843-9dbb61c2d7e3a-1796966613366.jpg",
         "buttonText": "Play",
         "enabled": true
+      },
+      {
+        "id": "external-1797995383068-ee85c449849998",
+        "provider": "custom",
+        "name": "FireHouse Sessions Meda",
+        "url": "",
+        "embed": "https://www.youtube.com/embed/-SEwp3fE3Jk",
+        "thumbnail": "./media/thumb-external-1797995383068-ee85c449849998-1797995414713.png",
+        "buttonText": "Play",
+        "enabled": true
       }
     ]
   },
