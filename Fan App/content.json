@@ -12,7 +12,7 @@
   "heroMedia": {
     "enabled": true,
     "type": "image",
-    "url": "./media/hero-image-1798116872432.png",
+    "url": "./media/hero-image-1798012441831.png",
     "animation": "float"
   },
   "chime": {
@@ -74,11 +74,11 @@
     "presentation": {
       "style": "image",
       "color": "#050505",
-      "url": "./media/media-card-image-1798011827216.png",
+      "url": "./media/media-card-image-1798117014790.gif",
       "animation": "none",
-      "image": "./media/media-card-image-1798011827216.png",
-      "wallpaper": "./media/media-card-image-1798011827216.png",
-      "backgroundImage": "./media/media-card-image-1798011827216.png"
+      "image": "./media/media-card-image-1798117014790.gif",
+      "wallpaper": "./media/media-card-image-1798117014790.gif",
+      "backgroundImage": "./media/media-card-image-1798117014790.gif"
     },
     "externalMedia": [
       {
