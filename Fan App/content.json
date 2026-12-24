@@ -12,15 +12,15 @@
   "heroMedia": {
     "enabled": true,
     "type": "image",
-    "url": "./media/hero-image-1798012441831.png",
+    "url": "./media/hero-image-1798117939196.png",
     "animation": "float"
   },
   "chime": {
     "enabled": true,
-    "url": "./media/chime-1798117830879.mp3",
+    "url": "./media/chime-1798013494786.mp3",
     "volume": 0.65
   },
-  "pillColor": "#0036bb",
+  "pillColor": "#003f98",
   "innerSurface": {
     "style": "image",
     "color": "#050505",
