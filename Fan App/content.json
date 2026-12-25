@@ -142,12 +142,12 @@
         "enabled": true
       },
       {
-        "id": "external-1797995996031-de9814eeb903f",
+        "id": "external-1798180823191-5d8994e885236",
         "provider": "custom",
-        "name": "FiyaHouse Sessions: Meda",
+        "name": "Solitaire",
         "url": "",
-        "embed": "https://www.youtube.com/embed/-SEwp3fE3Jk",
-        "thumbnail": "./media/thumb-external-1797995996031-de9814eeb903f-1797996002154.png",
+        "embed": "https://dj-mofiya.github.io/solitaire/",
+        "thumbnail": "./media/thumb-external-1798180823191-5d8994e885236-1798180840767.png",
         "buttonText": "Play",
         "enabled": true
       }
