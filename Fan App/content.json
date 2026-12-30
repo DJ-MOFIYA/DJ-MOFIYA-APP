@@ -24,10 +24,10 @@
   "innerSurface": {
     "style": "image",
     "color": "#050505",
-    "url": "./media/inner-surface-image-1798604024908.gif",
-    "image": "./media/inner-surface-image-1798604024908.gif",
-    "wallpaper": "./media/inner-surface-image-1798604024908.gif",
-    "backgroundImage": "./media/inner-surface-image-1798604024908.gif"
+    "url": "./media/inner-surface-image-1798604668005.gif",
+    "image": "./media/inner-surface-image-1798604668005.gif",
+    "wallpaper": "./media/inner-surface-image-1798604668005.gif",
+    "backgroundImage": "./media/inner-surface-image-1798604668005.gif"
   },
   "live": {
     "enabled": true,
