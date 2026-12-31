@@ -12,12 +12,12 @@
   "heroMedia": {
     "enabled": true,
     "type": "image",
-    "url": "./media/hero-image-1798445793371.png",
-    "animation": "float"
+    "url": "./media/hero-image-1798730014284.png",
+    "animation": "spin"
   },
   "chime": {
     "enabled": true,
-    "url": "./media/chime-1798445796509.mp3",
+    "url": "./media/chime-1798730016724.mp3",
     "volume": 0.65
   },
   "pillColor": "#0056f9",
